@@ -45,4 +45,4 @@ python scripts/build_workbook.py path/to/wfp_food_prices_nga.csv
 Python only reshapes the raw file into the `Data` table. Every figure on the other sheets is a live Excel formula. `scripts/render_excel.ps1` recalculates the workbook in Excel and exports the images.
 
 ---
-Abduljaleel AbdulSamad · [Portfolio](https://ibuild-ai.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ibuild-ai)
+Abduljaleel AbdulSamad · [Portfolio](https://ibuild-ai.github.io/data-portfolio/) · [LinkedIn](https://www.linkedin.com/in/ibuild-ai)
