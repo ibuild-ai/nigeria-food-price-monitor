@@ -4,7 +4,7 @@
 
 ![Dashboard](images/excel-dashboard.png)
 
-📥 **[Download the workbook](Nigeria_Food_Price_Monitor.xlsx)** · 📄 [Dashboard as PDF](images/excel-dashboard.pdf)
+🗣️ **[Findings briefing (PDF)](deck/Food_Price_Briefing.pdf)** · [PowerPoint](deck/Food_Price_Briefing.pptx) · 📥 **[Download the workbook](Nigeria_Food_Price_Monitor.xlsx)** · 📄 [Dashboard as PDF](images/excel-dashboard.pdf)
 
 ## Key findings
 
